@@ -1,0 +1,46 @@
+{
+  "name": "@flixly/cli",
+  "version": "0.1.0",
+  "description": "Experimental Flixly CLI: discover models, estimate credits, generate, resume jobs and download results.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Flixly <support@flixly.ai>",
+  "homepage": "https://www.flixly.ai/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flixlyai/cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flixlyai/cli/issues"
+  },
+  "bin": {
+    "flixly": "src/cli.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "keywords": [
+    "flixly",
+    "ai",
+    "image-generation",
+    "video-generation",
+    "cli",
+    "terminal",
+    "resumable"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "check:public": "node scripts/check-public.mjs",
+    "check": "npm run check:public && npm test"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}

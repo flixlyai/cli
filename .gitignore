@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+.env
+.env.*
+*.log
+*.tgz
+.DS_Store
+.flixly*/
+.flixly-cli-state.json*
+credentials.json
+*credentials*.json
+*.pem
+*.key
+outputs/
+downloads/
